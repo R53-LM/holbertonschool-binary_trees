@@ -1,9 +1,8 @@
 #include "binary_trees.h"
 
 /**
- * binary_tree_postorder - Traverses a binary tree using post-order traversal.
+ * binary_tree_height - measures the height of a binary tree.
  * @tree: Pointer to the root node of the tree.
- * @func: Pointer to the function called for each node's value.
  *
  * Return:  height of a binary tree or 0 if tree is NULL.
  */

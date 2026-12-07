@@ -2,8 +2,8 @@
 
 /**
  * binary_tree_inorder - goes through a binary tree using in-order traversal.
- * @tree: pointer to the root node of the tree to traverse.
- * @func: is a pointer to a function to call for each node.
+ * @tree: Pointer to the root node of the tree.
+ * @func: Pointer to the function called for each node's value.
  *
  */
 void binary_tree_inorder(const binary_tree_t *tree, void (*func)(int))

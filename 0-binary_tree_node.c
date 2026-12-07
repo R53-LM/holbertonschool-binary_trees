@@ -1,7 +1,7 @@
 #include "binary_trees.h"
 
 /**
- * struct binary_tree_s - Binary tree node
+ * binary_tree_node - creates a binary tree node
  * @value: Integer stored in the node
  * @parent: Pointer to the parent node
  * 

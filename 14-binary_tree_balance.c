@@ -9,22 +9,18 @@
 int binary_tree_balance(const binary_tree_t *tree)
 {
 	int r, l;
-	size_t ri, le;
 
 	if (tree == NULL)
 		return (0);
 	if (tree->left == NULL)
-		le = -1;
+		l = -1;
 	else
-		le = binary_tree_height(tree->left);
+		l = binary_tree_height(tree->left);
 
 	if (tree->right == NULL)
-		ri = -1;
+		r = -1;
 	else
-		ri = binary_tree_height(tree->right);
-
-	l = le;
-	r = ri;
+		r = binary_tree_height(tree->right);
 
 	return (l - r);
 }

@@ -15,12 +15,12 @@ int binary_tree_balance(const binary_tree_t *tree)
 	if (tree->left == NULL)
 		l = -1;
 	else
-		l = binary_tree_height(tree->left);
+		l = binary_tree_balance(tree->left);
 
 	if (tree->right == NULL)
 		r = -1;
 	else
-		r = binary_tree_height(tree->right);
+		r = binary_tree_balance(tree->right);
 
 	return (l - r);
 }
